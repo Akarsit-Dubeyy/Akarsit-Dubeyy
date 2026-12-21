@@ -1,46 +1,52 @@
-# Hey, I'm Akarsit 👋
+ <div align="center">
 
-### BCA Student | Exploring Computer Science
+# AKARSIT DUBEYY
 
-I'm a student interested in programming, technology, and understanding how things work behind the scenes. Currently building my foundation in computer science and improving my problem-solving skills.
+### BCA STUDENT · COMPUTER SCIENCE ENTHUSIAST
+
+*Learning the fundamentals. Exploring possibilities. Building step by step.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Akarsit--Dubeyy-181717?style=flat-square&logo=github)](https://github.com/Akarsit-Dubeyy)
+![Status](https://img.shields.io/badge/Currently-Learning-6366f1?style=flat-square)
+
+</div>
 
 ---
 
-### 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Pursuing Bachelor of Computer Applications (BCA).
-- 💻 Currently learning C programming, HTML and CSS.
-- 🧠 Exploring algorithms, logical thinking and problem-solving.
-- ⚙️ Interested in operating systems and computer fundamentals.
-- 🌱 Learning new concepts and improving through practice.
+I'm a BCA student interested in programming, technology, and understanding how computers work behind the scenes.
 
-### ⚡ Tech Stack
+- 🎓 Pursuing Bachelor of Computer Applications.
+- 💻 Learning C programming, HTML and CSS.
+- 🧠 Interested in algorithms and problem-solving.
+- ⚙️ Exploring operating systems and computer science fundamentals.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" alt="C, HTML, CSS"/>
+## ⚡ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" alt="C, HTML and CSS" />
 </p>
 
-### 🧩 Knowledge & Interests
+## 🧠 Knowledge & Interests
 
 - **Programming:** C fundamentals, functions and recursion.
-- **Web Development:** HTML and CSS fundamentals.
+- **Web:** HTML and CSS.
 - **Computer Science:** Operating systems and algorithms.
-- **Problem Solving:** Logic building and analytical thinking.
+- **Problem Solving:** Logical thinking and analytical skills.
 
-### 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api?username=Akarsit-Dubeyy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8" alt="GitHub Stats"/>
-</p>
-
-### 🤝 Connect
-
-<a href="https://github.com/Akarsit-Dubeyy">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=Akarsit-Dubeyy&theme=github-dark-blue&hide_border=true)](https://github.com/Akarsit-Dubeyy)
 
 ---
 
-<p align="center">
-  <i>Curiosity drives learning. Consistency builds understanding.</i>
-</p>
+<div align="center">
+
+**Thanks for visiting!**
+
+*Always learning. Always improving.*
+
+[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github)](https://github.com/Akarsit-Dubeyy?tab=repositories)
+
+</div>
