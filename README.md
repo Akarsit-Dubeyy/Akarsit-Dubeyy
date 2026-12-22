@@ -21,12 +21,15 @@ I'm a BCA student interested in programming, technology, and understanding how c
 - 💻 Learning C programming, HTML and CSS.
 - 🧠 Interested in algorithms and problem-solving.
 - ⚙️ Exploring operating systems and computer science fundamentals.
-
+<div align="center">
+ 
 ## ⚡ Tech Stack
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" alt="C, HTML and CSS" />
 </p>
+
+</div>
 
 ## 🧠 Knowledge & Interests
 
@@ -35,13 +38,14 @@ I'm a BCA student interested in programming, technology, and understanding how c
 - **Computer Science:** Operating systems and algorithms.
 - **Problem Solving:** Logical thinking and analytical skills.
 
+<div align="center">
+ 
 ## 📊 GitHub Activity
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Akarsit-Dubeyy&theme=github-dark-blue&hide_border=true)](https://github.com/Akarsit-Dubeyy)
 
 ---
 
-<div align="center">
 
 **Thanks for visiting!**
 
