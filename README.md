@@ -1,56 +1,31 @@
- <div align="center">
+# 30 Days of C Programming
 
-# AKARSIT DUBEYY
+Documenting a 30-day journey to build strong C fundamentals through consistent daily practice, independent problem-solving, and clean code.
 
-### BCA STUDENT · COMPUTER SCIENCE ENTHUSIAST
+**Progress:** Day 02 / 30 completed (~6.7%)  
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` 6.7%
 
-*Learning the fundamentals. Exploring possibilities. Building step by step.*
+## Approach
+- Solve each problem independently before checking references
+- Focus on understanding the underlying logic, not just getting the output
+- Track daily progress with clean folders and clear commits
 
-[![GitHub](https://img.shields.io/badge/GitHub-Akarsit--Dubeyy-181717?style=flat-square&logo=github)](https://github.com/Akarsit-Dubeyy)
-![Status](https://img.shields.io/badge/Currently-Learning-6366f1?style=flat-square)
+## Tech Stack
+- **Language:** C
+- **Compiler:** GCC
+- **Editor:** VS Code
+- **Version Control:** Git & GitHub
 
-</div>
+## Progress Log
 
----
+| Day | Folder | Focus | Status |
+| :--- | :--- | :--- | :--- |
+| Day 01 | [`Day-01`](./Day-01) | C fundamentals | Completed |
+| Day 02 | [`Day-02`](./Day-02) | C fundamentals | Completed |
 
-## 👨‍💻 About Me
+## How to Run
+Compile and execute any program locally with GCC:
 
-I'm a BCA student interested in programming, technology, and understanding how computers work behind the scenes.
-
-- 🎓 Pursuing Bachelor of Computer Applications.
-- 💻 Learning C programming, HTML and CSS.
-- 🧠 Interested in algorithms and problem-solving.
-- ⚙️ Exploring operating systems and computer science fundamentals.
-<div align="center">
- 
-## ⚡ Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" alt="C, HTML and CSS" />
-</p>
-
-</div>
-
-## 🧠 Knowledge & Interests
-
-- **Programming:** C fundamentals, functions and recursion.
-- **Web:** HTML and CSS.
-- **Computer Science:** Operating systems and algorithms.
-- **Problem Solving:** Logical thinking and analytical skills.
-
-<div align="center">
- 
-## 📊 GitHub Activity
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Akarsit-Dubeyy&theme=github-dark-blue&hide_border=true)](https://github.com/Akarsit-Dubeyy)
-
----
-
-
-**Thanks for visiting!**
-
-*Always learning. Always improving.*
-
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github)](https://github.com/Akarsit-Dubeyy?tab=repositories)
-
-</div>
+```bash
+gcc filename.c -o output
+./output
