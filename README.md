@@ -42,7 +42,7 @@ I'm a BCA student interested in programming, technology, and understanding how c
  
 ## 📊 GitHub Activity
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Akarsit-Dubeyy&theme=github-dark-blue&hide_border=true)](https://github.com/Akarsit-Dubeyy)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Akarsit-Dubeyy&theme=github-dark-blue&hide_border=true)](https://github.com/Akarsit-Dubeyy)
 
 ---
 
